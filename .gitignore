@@ -1,0 +1,22 @@
+# API keys / env
+.env
+.env.*
+*.key
+*api_key*
+*API_KEY*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large result files (regenerate via script)
+results/*.jsonl
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
